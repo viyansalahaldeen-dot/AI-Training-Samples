@@ -1,0 +1,77 @@
+AI Translation Error Correction Samles
+
+Task Type: AI-Generated Translation Review
+Language Pair: English - Arabic
+Objective: Identify translation errors, explain their impact, and provide accurate 
+corrections while preserving the original meaning.
+
+Sample 1:
+
+Source Text (English): The application allows users to manage their privacy settings.
+
+AI Translation (Arabic): يسمح التطبيق للمستخدمين بإدارة إعدادات الخصوصية الخاصة بهم.
+
+Identified Error:
+No significant translation error found.
+
+Impact: No negative impact on meaning or usability.
+
+Correction: No correction required.
+
+Sample 2:
+
+Source Text (English): Your session has expired. Please sign in again to continue.
+
+AI Translation (Arabic): انتهى اشتراكك. يُرجى تسجيل الدخول مرة أخرى للمتابعة.
+
+Identified Error:
+Semantic Error: "Your session" was incorrectly translated as "اشتراكك" instead of "جلستك".
+
+Impact: The mistranslation changes the meaning of the message and may confuse users
+about their account status.
+
+Correction: انتهت صلاحية جلستك. يُرجى تسجيل الدخول مرة أخرى للمتابعة.
+
+Sample 3:
+
+Source Text (English): Click Save to keep your change.
+
+AI Translation (Arabic): انقر فوق إلغاء للاحتفاظ بتغييراتك.
+
+Identified Error:
+Terminology Error: "Save" was incorrectly translated as "إلغاء" instead of "حفظ".
+
+Impact: Users may click the wrong action, potentially losing their unsaved changes.
+
+Correction: انقر فوق حفظ للاحتفاظ بتغييراتك.
+
+Sample 4:
+
+Source Text (English): Please do not share your password with anyone.
+
+AI Translated (Arabic): يُرجى مشاركة كلمة مرورك مع أي شخص.
+
+Identified Error:
+Negative Error: The word "not" was omitted, reversing the original instruction's meaning.
+
+Impact: This error creates a serious security risk by encouraging users to share their password.
+
+Correction: يُرجى عدم مشاركة كلمة مرورك مع أي شخص.
+
+Sample 5:
+
+Source Text (English): Your changes have been saved successfully.
+
+AI Translated (Arabic): تم حفظ الملف بنجاح.
+
+Identified Error:
+Subtitution Error: "Your changes" was incorrectly replaced with "الملف", introducing information 
+that does not exist in the source text.
+
+Impact: The mistranslation changes the meaning and may mislead users about what was successfully
+saved.
+
+Correction: تم حفظ تغييراتك بنجاح.
+
+
+

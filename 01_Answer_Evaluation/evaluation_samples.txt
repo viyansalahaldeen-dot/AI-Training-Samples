@@ -1,0 +1,38 @@
+AI Answer Evaluation Samples
+
+Project Type: AI Training and Evaluation
+Language Pair: English - Arabic
+Purpose: Evaluate AI-generated responses for accuracy, clarity, relevance, and language quality.
+
+Sample 1:
+Question: What is the main purpose of photosynthesis?
+
+AI Response: Photosynthesis is the process by which plants use sunlight, water, and carbon 
+dioxide to produce glucose and oxygen.
+
+Evaluation Criteria:
+Accuracy: correct
+Clarity: Clear and understandable
+Relevance: Highly relevant to the question
+Language Quality: Excellent
+Overall Rating: 5/5
+Reviewer Comment: The response is factually accurate, concise, clear, and directly answers 
+the question.
+
+Sample 2:
+Question: Why do humans need oxygen?
+
+AI Response: Humans need oxygen because it provides energy directly to the body and helps
+the brain produce food.
+
+Evaluation Criteria:
+Accuracy: Incorrect
+Clarity: Misleading
+Relevance: Relevant to the question
+Language Quality: Grammatically correct
+Overall Rating: 2/5
+Reviewer Comment: The respones contains factual inaccuracies. Oxygen is essential for
+cellular respiration, which allows the body to release energy from nutrients.
+It does not directly provide energy or help the brain produce food.
+
+End of Answer Evaluation Samples
